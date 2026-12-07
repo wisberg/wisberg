@@ -1,9 +1,6 @@
 
 # Duff Isberg
 
-**Technology Director & Software Engineer**  
-Toronto, Canada
-
 I am a Technology Director with over nine years of professional experience in software development, technical leadership and digital product development.
 
 In my current role, I lead engineering teams, oversee technical architecture and manage the development and delivery of digital products for global healthcare brands. My responsibilities span technical strategy, solution architecture, resource planning, development standards and project execution.
