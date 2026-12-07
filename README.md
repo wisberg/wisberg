@@ -1,12 +1,31 @@
 
-# Duff Isberg
+<sub>ENGINEERING / TECHNOLOGY / DESIGN</sub>
+
+# Duff Isberg.
 
 **Technology Director & Software Engineer**  
-Toronto, Canada
-
-[Website](https://duffisberg.com/) / [LinkedIn](https://www.linkedin.com/in/duffisberg) / [Substack](https://duffisberg.substack.com) / [Email](mailto:duffisberg@gmail.com)
+Based in Toronto, Canada
 
 ---
+
+<table>
+<tr>
+<td width="33%" align="center">
+<h2>9+</h2>
+<sub>YEARS OF EXPERIENCE</sub>
+</td>
+<td width="33%" align="center">
+<h3>Engineering</h3>
+<sub>DEVELOPMENT & ARCHITECTURE</sub>
+</td>
+<td width="33%" align="center">
+<h3>Leadership</h3>
+<sub>TECHNOLOGY & STRATEGY</sub>
+</td>
+</tr>
+</table>
+
+## About
 
 In my current role as a Technology Director, I lead technical development, manage engineering teams and oversee the delivery of digital products for global healthcare brands.
 
@@ -18,36 +37,40 @@ I have over nine years of professional experience in software development, with 
 <tr>
 <td width="50%" valign="top">
 
-<sub>01 / PROFESSIONAL FOCUS</sub>
+<sub>01 — EXPERTISE</sub>
 
-#### Technology Leadership
-Technology strategy and engineering leadership.
+### Professional Focus
 
-#### Software Engineering
-Web development and application architecture.
+---
 
-#### Artificial Intelligence
-AI development, automation and internal tooling.
+↳ Technology strategy and engineering leadership
 
-#### Digital Products
-Digital product development and design systems.
+↳ Web development and application architecture
+
+↳ AI development, automation and internal tooling
+
+↳ Digital product development and design systems
 
 </td>
 <td width="50%" valign="top">
 
-<sub>02 / TECHNOLOGIES</sub>
+<sub>02 — TOOLKIT</sub>
 
-#### Languages
-`TypeScript` `JavaScript` `Python` `C++` `HTML` `CSS`
+### Technologies
 
-#### Frameworks & Runtime
-`React` `Next.js` `Node.js` `Eleventy`
+---
 
-#### Platforms & Infrastructure
-`AWS` `Vercel` `GitLab` `Sanity` `WordPress`
+**Languages**  
+TypeScript · JavaScript · Python · C++ · HTML · CSS
 
-#### Design
-`Figma` `Adobe Creative Suite`
+**Frameworks & Runtime**  
+React · Next.js · Node.js · Eleventy
+
+**Platforms & Infrastructure**  
+AWS · Vercel · GitLab · Sanity · WordPress
+
+**Design**  
+Figma · Adobe Creative Suite
 
 </td>
 </tr>
@@ -55,13 +78,36 @@ Digital product development and design systems.
 
 <br>
 
-<sub>03 / PERSONAL INTERESTS</sub>
+<sub>03 — BEYOND WORK</sub>
+
+### Personal Interests
 
 I enjoy experimenting with emerging technologies, robotics, embedded systems, astrophotography and building software that solves interesting problems.
 
+`Artificial Intelligence` `Robotics` `Embedded Systems` `Astronomy`
+
+<br>
+
 ---
 
-<sub>DUFF ISBERG — TORONTO, CA</sub>
+<table>
+<tr>
+<td width="50%">
+
+**[duffisberg.com ↗](https://duffisberg.com/)**  
+<sub>Personal website</sub>
+
+</td>
+<td width="50%" align="right">
+
+[LinkedIn](https://www.linkedin.com/in/duffisberg) / [Substack](https://duffisberg.substack.com) / [Email](mailto:duffisberg@gmail.com)
+
+<sub>Toronto, Canada</sub>
+
+</td>
+</tr>
+</table>
+
 
 
 
