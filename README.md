@@ -1,29 +1,35 @@
 
-# I'm Duff,
+# Duff Isberg
 
+Technology Director & Software Engineer  
+Toronto, Canada
 
+I'm currently VP, Associate Technology Director at GSW, powered by Syneos Health, where I lead technical development, manage engineering teams and oversee the delivery of digital products for global healthcare brands.
 
-Technology Director, Developer & Designer with 7+ years professional experience. I've worked with many different frameworks, languages and products while freelancing and starting my own web development & design business. 
-## Skills
-React (JS, HTML, CSS, Next.js, TS), CMS (Wordpress, Shopify), UX Design (Figma, Adobe Creative Suite), GraphQL, MongoDB, Node.js, C++, Python
+I have over seven years of professional experience in software development, with a background in engineering, UX design and entrepreneurship. Alongside my leadership responsibilities, I remain actively involved in development, technical architecture and the adoption of new technologies.
 
+### Professional Focus
 
-## Projects
-[BankNote](https://github.com/wisberg/banknote) - BankNote is a react web application for all things currency, featuring a currency converter & currency news section.
+- Technology strategy and engineering leadership
+- Web development and application architecture
+- AI development, automation and internal tooling
+- Digital product development and design systems
 
-[Voyager](https://github.com/wisberg/voyager) - Voyager is a search engine built with React and the uSearch API. Search the web, news and images.
+### Technologies
 
+**Languages:** TypeScript, JavaScript, Python, C++, HTML, CSS
 
-## Currently Building
-AI Chess Bot using Javascript
+**Frameworks:** React, Next.js, Node.js, Eleventy
 
-Typescript + Next.js Project
+**Platforms & Infrastructure:** AWS, Vercel, GitLab, Sanity, WordPress
 
-C# and Linux Arduino & Raspberry Pi Robots
+**Design:** Figma, Adobe Creative Suite
 
+### Personal Interests
 
+Outside of work, I enjoy developing my own software, experimenting with AI, robotics and embedded systems, and pursuing an interest in astronomy and astrophotography.
 
+---
 
+[Website](https://duffisberg.com/) · [LinkedIn](https://www.linkedin.com/in/duffisberg) · [Substack](https://duffisberg.substack.com) · [Email](mailto:duffisberg@gmail.com)
 
-## Get in touch.
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=react-fi&logoColor=white)](https://duffisberg.com/)[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/duffisberg)[![substack](https://img.shields.io/badge/Substack-FFA500?style=for-the-badge&logo=substack&logoColor=white)](https://duffisberg.substack.com)[![email](https://img.shields.io/badge/Email-96afab?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:duffisberg@gmail.com)
